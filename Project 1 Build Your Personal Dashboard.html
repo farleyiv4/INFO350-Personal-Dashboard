@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+    <head>
+        <title>My Personal Dashboard</title>
+        <style>
+            body {
+                background-color: rgba(0, 0, 0, 0.863);
+                font-family: Arial, sans-serif;
+                text-align:center;
+                margin: 30px;
+            }
+            .dashboard {
+                max-width: 800px;
+                margin: 0 auto;
+            }
+            .profile-card,
+            .input-form{
+                background-color: rgb(245, 212, 26);
+                padding: 25px;
+                margin: 20px 0;
+                border-radius: 15px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            }
+            .profile-card,
+            .input-form {
+                transition: all 0.3s ease;
+            }
+            .profile-card:hover,
+            .input-form:hover {
+                transform: scale(1.03);
+            }
+            input{
+                width: 80%;
+                padding: 10px;
+                margin: 8px 0;
+                border: 1px solid rgb(136, 133, 133);
+                border-radius: 5px;
+            }
+            button {
+                background-color: rgb(221, 18, 18);
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+            }
+            button:hover {
+                background-color: rgb(209, 207, 198);
+                transform: scale(1.03);
+            }
+            @media (max-width: 600px) {
+                body {
+                    padding: 15px;
+                    }
+                    input{
+                        width: 90%;
+                    }
+                    }
+                    
+                    
+        </style>
+    </head>
+    <body>
+        <div class="dashboard">
+            <h1>Welcome to My Personal Dashboard</h1>
+            <!--profile card-->
+            <div class="profile-card">
+                <h2>Leon Farley IV</h2>
+                <p>VCU Master's Student</p>
+                <p><strong>Name:</strong> <span Id="display-name">Leon Farley IV</span></p>
+                <p><strong>email:</strong> <span Id= "display-email">farleyivl@vcu.edu</span></p>
+                <p>
+                    <strong>Favorite Color:</strong> <span Id="display-color">Purple</span>
+                </p>
+            </div>
+            <!--input form-->
+            <div class="input-form">
+                <h2>Enter Your Information</h2>
+                <form>
+                    <input type="text" id="name" placeholder="Enter your name" name="name">
+                    <input  type="email" id="email" placeholder="Enter your email" name="email">
+                    <input type="text" id="color" placeholder="Enter your favorite color"  name="color">
+                    <button type="submit">Update Profile</button>            
+            </div>
+        </div>
+        <script>
+            function updateProfile() {
+                //get information from the input boxes
+                let name =document.getElementById('name').value;
+                let email = document.getElementById('email').value;
+                let favoriteColor = document.getElementById('color').value;
+                
+                document.getElementById('display-name').textContent = name;
+                document.getElementById('display-email').textContent = email;
+                document.getElementById('display-color').textContent = favoriteColor;
+
+                //change the profile card background color
+                document.querySelector('.profile-card').style.backgroundColor = favoriteColor;
+            }
+        </script>
+    </body>
+</html>
