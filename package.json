@@ -1,0 +1,16 @@
+
+{
+  "name": "info350-personal-dashboard",
+  "version": "1.0.0",
+  "description": "INFO 350 Full-Stack Personal Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
